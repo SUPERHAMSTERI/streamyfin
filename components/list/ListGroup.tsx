@@ -29,8 +29,8 @@ export const ListGroup: React.FC<PropsWithChildren<Props>> = ({
         </Text>
       ) : null}
       <View
-        style={[]}
-        className='flex flex-col rounded-xl overflow-hidden pl-0 bg-neutral-900'
+        style={styles.card}
+        className='flex flex-col rounded-3xl overflow-hidden pl-0 bg-neutral-900'
       >
         {Children.map(childrenArray, (child, index) => {
           if (isValidElement<{ style?: ViewStyle }>(child)) {
@@ -52,6 +52,9 @@ export const ListGroup: React.FC<PropsWithChildren<Props>> = ({
 };
 
 const styles = StyleSheet.create({
+  card: {
+    borderCurve: "continuous",
+  },
   borderBottom: {
     borderBottomWidth: StyleSheet.hairlineWidth,
     borderBottomColor: "#3D3C40",
